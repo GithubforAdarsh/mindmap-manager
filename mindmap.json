@@ -1,0 +1,179 @@
+{
+  "title": "ADARSH Knowledge Map",
+  "metadata": {
+    "owner": "ADARSH",
+    "last_updated": "2025-12-04 20:27:35"
+  },
+  "nodes": {
+    "DevOps": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "Docker": {
+          "content": "",
+          "notes": [],
+          "children": {
+            "Push error": {
+              "content": "Fixed using docker login",
+              "notes": [],
+              "children": {}
+            }
+          }
+        }
+      }
+    },
+    "Testing": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "Refactor": {
+          "content": "Improved code structure",
+          "notes": [],
+          "children": {
+            "Success": {
+              "content": "",
+              "notes": [],
+              "children": {}
+            }
+          }
+        }
+      }
+    },
+    "AWS": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "S3": {
+          "content": "",
+          "notes": [
+            {
+              "text": "Remember to enable versioning",
+              "ts": "2025-12-04 20:11:24"
+            }
+          ],
+          "children": {
+            "Bucket Policies": {
+              "content": "Grant read access to CloudFront",
+              "notes": [],
+              "children": {}
+            }
+          }
+        }
+      }
+    },
+    "Kubernetes": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "Helm": {
+          "content": "",
+          "notes": [
+            {
+              "text": "Great for deployment automation",
+              "ts": "2025-12-04 20:19:24"
+            }
+          ],
+          "children": {
+            "Charts": {
+              "content": "Package manager",
+              "notes": [],
+              "children": {}
+            }
+          }
+        }
+      }
+    },
+    "IBMCloud": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "PasswordRecovery": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        },
+        "ResourceGroupCheck": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "Git": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "PushError": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        },
+        "RemoveFileFix": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "Programming": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "AsyncAwait": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        },
+        "ParseFunction": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "Security": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "MalwareResearch": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "VSCode": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "UpdateIssue": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "Browser": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "LocalStorage": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    },
+    "MongoDB": {
+      "content": "",
+      "notes": [],
+      "children": {
+        "Scaling": {
+          "content": "",
+          "notes": [],
+          "children": {}
+        }
+      }
+    }
+  }
+}
